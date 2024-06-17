@@ -96,6 +96,8 @@ footer {
       <h2>Introducción</h2>
       <p>El sistema de facturación es una herramienta poderosa que te ayuda a administrar tu negocio de manera eficiente. Con este sistema, puedes crear y enviar facturas, realizar un seguimiento de los pagos, generar informes y mucho más.</p>
     </section>
+![image](https://github.com/esandroproyecto/Wiki/assets/93389360/00b8d1d0-e744-4b07-833d-2ae7afc9921b)
+![106508034_721884245313777_3939834372834638109_n](https://github.com/esandroproyecto/Wiki/assets/93389360/d1a2911b-0c50-4f2d-b1c4-849a19a86878)
 
     <section id="funcionalidades">
       <h2>Funcionalidades</h2>
