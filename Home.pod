@@ -1,7 +1,9 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, in
+![Cosas-que-hago-muy-bien](https://github.com/esandroproyecto/Wiki/assets/93389360/ec299b02-5c8d-438a-bfe3-ace8de15979a)
+itial-scale=1.0">
   <title>Sistema de Facturación | Wiki</title>
   <style>
 
